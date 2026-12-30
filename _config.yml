@@ -70,3 +70,6 @@ defaults:
       layout: single
       author_profile: false
       share: true
+
+include:
+  - _pages
