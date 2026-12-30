@@ -1,0 +1,9 @@
+main:
+  - title: "Projects"
+    url: /projects/
+  - title: "Telescope Blog"
+    url: /categories/#telescope-mount
+  - title: "General Blog"
+    url: /categories/#general
+  - title: "All Posts"
+    url: /categories/
